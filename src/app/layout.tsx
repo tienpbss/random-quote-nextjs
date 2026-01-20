@@ -24,9 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className="h-screen w-full bg-[url('/images/hoanghon.jpg')] bg-cover bg-center">
         {children}
       </body>
     </html>
